@@ -120,7 +120,6 @@ line-height: 2em;
 }
 /* celular */
 @media screen and (max-width:678px){
-    
     body{
         width: 100%;
         display: block;
@@ -128,11 +127,13 @@ line-height: 2em;
         min-width: 320px;
         background-color: bisque;
     }
+    p{
+        font-size: 1rem;
+    }
     .p2{
     font-size: 2.2rem;}
     .p3{
     font-size: 2.2rem;
-   
 }
 .div3{
      display: block;
@@ -159,7 +160,7 @@ line-height: 2em;
    font-size: 2.4rem;
 } 
 .vd1{
-  width: 90%;
+  width: 80%;
   }
 }
 /*tablet*/
