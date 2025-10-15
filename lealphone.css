@@ -1,0 +1,192 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+body{
+    font-size: 1.5rem;
+    text-align: center;
+    align-items:center;
+    font-family: 'Times New Roman', Times, serif;
+    width: 100%;
+    min-width: 320px;
+}
+header{
+    background-color: black;
+    width: 100%;
+    text-align: left;
+}
+.img1{
+    width: 30%;
+    margin-left: 2%;
+   }
+.p1{
+     background-color: rgb(58, 56, 56);
+    text-align: center;
+    color: white;
+    padding: 1%;
+}
+div{
+    padding: 2% 5%;
+}
+.img2{
+    width: 100%;
+    border-radius: 15px;
+}
+.div2{
+    display:flex;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;   
+}
+.img3{
+    width: 90%;
+    margin: 5%;
+}
+.p2{
+    font-size: 3rem;
+    line-height: 1.5em;
+}
+.p3{
+  font-size: 3rem;
+  margin-bottom: 5%;
+}
+.div3{
+    display:flex;
+    grid-template-columns: 1fr 1fr 1fr;
+ }
+ .img4{
+    width: 80%;
+    margin-right:30%;
+}
+ul{
+    text-align: left;
+    list-style:square ;
+    padding-right: 10%;
+  }
+.div4{
+    display: flex;
+    position:static;
+ }
+.img5{
+ width: 6%;
+ position: fixed;
+ bottom: 10px;        
+  right: 10px;         
+  z-index: 10;
+}
+.p4{
+    font-size: 3rem;
+}
+.p5{
+margin-left: 10%;
+margin-right: 10%;
+font-size: 1.8rem;
+}
+.img6{
+    width: 20%;
+    margin: 5%;
+}
+.img7{
+    width:30%;
+}
+.p6{
+    font-size: 1.9rem;
+    text-align: left;
+    margin-left: 2%;
+}
+.p7{
+   font-size: 3rem;
+   text-align: left;
+margin-left: 2%;
+} 
+a{
+    color: white;
+}
+a:link{color:green}
+a:visited{color: blue;}
+a:hover{color: coral;}
+a:active{color: red;}
+.div5{
+    background-color: rgb(58, 56, 56);
+}
+.vd1{
+  width: 60%;
+  }
+footer{
+    background-color: black;
+    color:white;
+    padding: 5%;
+}
+p{
+line-height: 2em;
+}
+/* celular */
+@media screen and (max-width:678px){
+    
+    body{
+        width: 100%;
+        display: block;
+        font-size: 1.2rem;
+        min-width: 320px;
+        background-color: bisque;
+    }
+    .p2{
+    font-size: 2.2rem;}
+    .p3{
+    font-size: 2.2rem;
+   
+}
+.div3{
+     display: block;
+}
+   .img3{
+    width: 100%;}
+    .img4{
+        width: 50%;
+       margin-left: 25%;
+    }
+    .img5{
+        width: 10%;
+    }
+    .img6{
+        width: 30%;
+    }
+    .p4{
+        font-size: 2.5rem;
+    }
+    .p5{
+        font-size: 1.5rem;
+    }
+    .p7{
+   font-size: 2.4rem;
+} 
+.vd1{
+  width: 90%;
+  }
+}
+/*tablet*/
+@media screen and (min-width:679px) and (max-width:1023px)
+{
+    body{
+        width: 100%;
+        font-size: 1.4rem;
+        background-color: rgb(241, 241, 122);
+    }
+    .p2{
+    font-size: 2.5rem;
+}
+ .img4{
+        width: 40%;
+       margin-left: 25%;
+    }
+.div3{
+    display: block;
+}
+    .img6{
+        width: 30%;
+}
+.p7{
+   font-size: 2.4rem;
+} 
+.vd1{
+  width: 80%;
+  }
+}
